@@ -224,10 +224,14 @@ dialog h2 { margin: 0 0 48px; font-size: clamp(27px, 3.2vw, 44px); text-transfor
   dialog:has(.success:not([hidden])) h2 { margin-bottom: 36px; }
 }
 
-@media (width > 1440px) {
+@media (min-width: 1441px) {
   body {
     overflow-x: clip;
-    background: #ededed url("assets/wide-background.svg") repeat-x center top / 4320px 8883px;
+    background-color: #ededed;
+    background-image: url("assets/wide-background.svg?v=2");
+    background-position: center top;
+    background-size: 4320px 8883px;
+    background-repeat: repeat-x;
   }
 
   .desktop { overflow: visible; }
