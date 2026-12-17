@@ -223,3 +223,12 @@ dialog h2 { margin: 0 0 48px; font-size: clamp(27px, 3.2vw, 44px); text-transfor
   .success img { width: min(260px, 82%); margin: 4px 0 24px; }
   dialog:has(.success:not([hidden])) h2 { margin-bottom: 36px; }
 }
+
+@media (width > 1440px) {
+  body {
+    overflow-x: clip;
+    background: #ededed url("assets/wide-background.svg") repeat-x center top / 4320px 8883px;
+  }
+
+  .desktop { overflow: visible; }
+}
